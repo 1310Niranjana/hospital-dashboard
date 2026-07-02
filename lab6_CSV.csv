@@ -1,0 +1,51 @@
+Patient_ID,Patient_Name,Age,Gender,Department,Doctor,Admission_Type,Stay_Days,Bill_Amount,Payment_Status
+101,Arun,35,Male,Cardiology,Dr. Raj,Emergency,5,45000,Paid
+102,Priya,28,Female,Neurology,Dr. Meena,Regular,3,32000,Pending
+103,Karthik,40,Male,Orthopedics,Dr. Kumar,Emergency,7,65000,Paid
+104,Anitha,22,Female,Pediatrics,Dr. Ravi,Regular,2,15000,Paid
+105,Vijay,45,Male,Oncology,Dr. John,Emergency,6,78000,Pending
+106,Divya,31,Female,ENT,Dr. Priya,Regular,4,26000,Paid
+107,Rahul,50,Male,General Medicine,Dr. Sharma,Emergency,8,55000,Paid
+108,Meena,27,Female,Dermatology,Dr. Kavitha,Regular,2,12000,Paid
+109,Suresh,38,Male,Urology,Dr. Ashok,Emergency,5,48000,Pending
+110,Lakshmi,42,Female,Gynecology,Dr. Nisha,Regular,4,34000,Paid
+111,Ramesh,33,Male,Cardiology,Dr. Raj,Regular,3,30000,Paid
+112,Sneha,25,Female,Neurology,Dr. Meena,Emergency,6,61000,Pending
+113,Manoj,48,Male,Orthopedics,Dr. Kumar,Regular,5,42000,Paid
+114,Keerthana,29,Female,Pediatrics,Dr. Ravi,Emergency,4,29000,Paid
+115,Ajay,36,Male,Oncology,Dr. John,Regular,7,83000,Pending
+116,Pooja,24,Female,ENT,Dr. Priya,Regular,2,18000,Paid
+117,Naveen,41,Male,General Medicine,Dr. Sharma,Emergency,5,39000,Paid
+118,Asha,34,Female,Dermatology,Dr. Kavitha,Regular,3,16000,Paid
+119,Kiran,39,Male,Urology,Dr. Ashok,Emergency,6,51000,Pending
+120,Rekha,30,Female,Gynecology,Dr. Nisha,Regular,4,36000,Paid
+121,Deepak,46,Male,Cardiology,Dr. Raj,Emergency,8,76000,Paid
+122,Nisha,27,Female,Neurology,Dr. Meena,Regular,3,31000,Paid
+123,Harish,44,Male,Orthopedics,Dr. Kumar,Emergency,7,69000,Pending
+124,Kavya,23,Female,Pediatrics,Dr. Ravi,Regular,2,17000,Paid
+125,Prakash,52,Male,Oncology,Dr. John,Emergency,9,95000,Pending
+126,Sowmya,32,Female,ENT,Dr. Priya,Regular,3,22000,Paid
+127,Vinod,37,Male,General Medicine,Dr. Sharma,Emergency,4,37000,Paid
+128,Shalini,26,Female,Dermatology,Dr. Kavitha,Regular,2,14000,Paid
+129,Ganesh,49,Male,Urology,Dr. Ashok,Emergency,6,56000,Pending
+130,Anu,35,Female,Gynecology,Dr. Nisha,Regular,5,41000,Paid
+131,Santhosh,43,Male,Cardiology,Dr. Raj,Emergency,6,62000,Paid
+132,Preethi,28,Female,Neurology,Dr. Meena,Regular,3,28000,Paid
+133,Dinesh,39,Male,Orthopedics,Dr. Kumar,Emergency,5,47000,Pending
+134,Renu,21,Female,Pediatrics,Dr. Ravi,Regular,2,15000,Paid
+135,Mohan,47,Male,Oncology,Dr. John,Emergency,8,88000,Pending
+136,Swathi,29,Female,ENT,Dr. Priya,Regular,3,24000,Paid
+137,Akash,34,Male,General Medicine,Dr. Sharma,Emergency,4,35000,Paid
+138,Bindu,31,Female,Dermatology,Dr. Kavitha,Regular,2,13000,Paid
+139,Rajesh,45,Male,Urology,Dr. Ashok,Emergency,7,64000,Pending
+140,Geetha,38,Female,Gynecology,Dr. Nisha,Regular,4,39000,Paid
+141,Sunil,36,Male,Cardiology,Dr. Raj,Regular,3,33000,Paid
+142,Vaishnavi,25,Female,Neurology,Dr. Meena,Emergency,5,54000,Pending
+143,Kishore,42,Male,Orthopedics,Dr. Kumar,Regular,4,41000,Paid
+144,Harini,24,Female,Pediatrics,Dr. Ravi,Regular,2,16000,Paid
+145,Sachin,53,Male,Oncology,Dr. John,Emergency,10,99000,Pending
+146,Neha,30,Female,ENT,Dr. Priya,Regular,3,23000,Paid
+147,Rohit,40,Male,General Medicine,Dr. Sharma,Emergency,5,43000,Paid
+148,Pavithra,27,Female,Dermatology,Dr. Kavitha,Regular,2,15000,Paid
+149,Ajith,48,Male,Urology,Dr. Ashok,Emergency,6,59000,Pending
+150,Chitra,33,Female,Gynecology,Dr. Nisha,Regular,4,37000,Paid
